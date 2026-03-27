@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice",
+      "email": "user@demo.com",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "u2",
+      "name": "Bob",
+      "email": "manager@demo.com",
+      "password": "1234",
+      "role": "manager"
+    },
+    {
+      "id": "u3",
+      "name": "Carol",
+      "email": "tech@demo.com",
+      "password": "1234",
+      "role": "technician"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TSK-9423-HID",
+      "title": "AC is not working ",
+      "description": "Fix temp. issue",
+      "status": "CONFIRMED",
+      "reportedBy": "u1",
+      "reportedByName": "Alice",
+      "assignedTo": "u3",
+      "assignedToName": "Carol",
+      "materialRequest": {
+        "reason": "i need wire",
+        "status": "APPROVED"
+      },
+      "createdAt": "2026-03-26T11:01:42.921Z",
+      "updatedAt": "2026-03-26T12:01:57.175Z"
+    },
+    {
+      "id": "TSK-1236-ZZK",
+      "title": "water tab is not working",
+      "description": "",
+      "status": "OPEN",
+      "reportedBy": "u1",
+      "reportedByName": "Alice",
+      "assignedTo": null,
+      "assignedToName": null,
+      "materialRequest": null,
+      "createdAt": "2026-03-26T11:02:00.795Z",
+      "updatedAt": "2026-03-26T11:02:00.795Z"
+    }
+  ]
+}
